@@ -24,5 +24,6 @@ BowlerKernel.ensureUpdated(true,
 	"https://github.com/madhephaestus/GearGenerator.git",
 	"https://github.com/CommonWealthRobotics/Style-Cadoodle.git",
 	"https://github.com/CommonWealthRobotics/SmallKat.git",
+	"https://github.com/OperationSmallKat/Katapult.git",
 	"https://github.com/madhephaestus/VexVitaminsRobot");
 Vitamins.loadAllScriptFiles();
